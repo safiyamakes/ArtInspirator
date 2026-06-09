@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1769151862 source:c:\users\safiya shabir\desktop\c++ projects\painting ideas generator\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+
